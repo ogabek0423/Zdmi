@@ -4,9 +4,6 @@ backgroundColor = "#0f172a"
 secondaryBackgroundColor = "#1A1F2E"
 textColor = "#FAFAFA"
 
-[theme.chart]
-categoricalColors = ["#FF6B6B", "#4ECDC4", "#45B7D1", "#96CEB4", "#FFEEAD"]
-
 [client]
 toolbarMode = "viewer"
 
@@ -14,6 +11,5 @@ toolbarMode = "viewer"
 hideTopBar = true
 
 [server]
-address = '127.0.0.1'
+address = "0.0.0.0"
 port = 8501
-
